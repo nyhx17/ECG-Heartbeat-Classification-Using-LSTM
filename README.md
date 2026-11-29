@@ -132,6 +132,12 @@ The LSTM model consists of the following layers:
 9. Evaluate model performance.
 10. Generate a classification report and confusion matrix.
 
+**Google Colab Notebook:**
+
+https://colab.research.google.com/drive/1Z61JCsxlotzkHb99eTbZLi4AMsLXDpGc?usp=sharing
+
+The notebook contains the complete Python implementation, model training process, evaluation results, and visualizations.
+
 ## Conclusion
 
 This project demonstrates the implementation of an LSTM neural network for ECG heartbeat classification.
