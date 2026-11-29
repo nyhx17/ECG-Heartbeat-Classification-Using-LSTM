@@ -97,16 +97,16 @@ The project is implemented using Python in Google Colab.
 ## Visualizations
 
 ### Class Distribution
-images/ECG Class Distribution.png
+![Class Distribution](<images/ECG Class Distribution.png>)
 
 ### Example ECG Heartbeat Signals
-images/ECG Heartbeat Signals.png
+![ECG Heartbeat Signals](<images/ECG Heartbeat Signals.png>)
 
 ### Training History
-images/ECG Training History.png
+![Training History](<images/ECG Training History.png>)
 
 ### Confusion Matrix
-images/ECG Confusion Matrix.png
+![Confusion Matrix](<images/ECG Confusion Matrix.png>)
 
 **Model Architecture:**
 
