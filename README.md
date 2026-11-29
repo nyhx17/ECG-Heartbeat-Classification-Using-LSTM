@@ -94,6 +94,20 @@ The project is implemented using Python in Google Colab.
 - Scikit-learn
 - TensorFlow / Keras
 
+## Visualizations
+
+### Class Distribution
+images/ECG Class Distribution.png
+
+### Example ECG Heartbeat Signals
+images/ECG Heartbeat Signals.png
+
+### Training History
+images/ECG Training History.png
+
+### Confusion Matrix
+images/ECG Confusion Matrix.png
+
 **Model Architecture:**
 
 The LSTM model consists of the following layers:
